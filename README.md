@@ -50,6 +50,16 @@ Here is an example of the difference in computation time using this method with 
 ```math
   \gamma(\theta) = (\cos\theta+\sin\theta, \sin\theta - \sin(3\theta)/3).
 ```
+
+<p align="center">
 <img width="639" height="475" alt="Screenshot 2027-01-01 at 2 15 06 AM" src="https://github.com/user-attachments/assets/f1a0ae33-750a-4de6-a43f-3dbbdc44aa1d" />
+<p>
+  
+- Computation time increases fast as the number of Fekete points increases
+- For randomly chosen starting points, GD appears to be significantly slower than using a homotopy with adjustments for just a couple points.
+- This suggests that using this method for finding lots of Fekete points could be inefficient. However, it could be effective for finding jew a couple Fekete points. Knowing where just a few Fekete points go, we may then be able to make guesses where the rest of the Fekete points will be, and use that as an initial guess for using Gradient Descent or other methods by their self.
+- Differences in computation times will differ for different curves.
+
+
 
 
