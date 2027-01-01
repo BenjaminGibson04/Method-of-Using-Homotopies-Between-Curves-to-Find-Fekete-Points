@@ -3,11 +3,14 @@ This repository includes an algorithm in Python that uses Homotopies between a c
 
 When performing polynomial interpolation, our goal is to solve the sum of least squares problem $V\vec x = \vec b$, where $V$ is the Vandermonde matrix
 ```math
-\begin{pmatrix}
+V = \begin{pmatrix}
   1 & z_1 & z_1^2 & \cdots & z_1^n\\
   1 & z_2 & z_2^2 & \cdots & z_2^n\\
-  1 & z_3 & z_3^2 & \cdots & z_3^n\\
   | & | & | & \cdots & |\\
   1 & z_n & z_n^2 & \cdots & z_n^n\\
-\end{pmatrix}
+\end{pmatrix}.
+```
+Ideally we want to find points $z_1,\dots,z_n$ which prevent vector columns of $V$ from being almost linearly dependent, making the sum of least squares problem more stable. We want to maximize
+```math
+\det|V| = \prod_{1 \leq i < j \leq n}|z_i - z_j|
 ```
