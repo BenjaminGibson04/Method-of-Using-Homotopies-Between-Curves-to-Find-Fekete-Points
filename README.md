@@ -26,24 +26,26 @@ On the unit circle $C$, the Fekete points are the roots of unity (this can be sh
 
 
 ## Steps
-1. **Paramerize the curves**: The circle is $\gamma_1:[0,2\pi] \to \mathbb{R}^2$, \hspace{0.3cm}$\gamma_1(\theta) = (\cos\theta, \sin\theta)$.
-
+1. ### **Paramerize the curves**:
+   The circle is $\gamma_1:[0,2\pi] \to \mathbb{R}^2$, \hspace{0.3cm}$\gamma_1(\theta) = (\cos\theta, \sin\theta)$.
    For $\partial\Omega$, given a discrete set of points $\{z_i\}_{i=1}^k \in \partial\Omega$, apply the **Fast Fourier Transform** to find a smooth approximation
 ```math
 \gamma_2: [0,2\pi] \to \mathbb{R}^2, \hspace{0.4cm}\gamma_2(\theta) = \sum_{n=0}^K(a_n,b_n)\cos(n\theta) + (\alpha_n,\beta_n)\sin(n\theta).
 ```
-2. **Deformation**: the deformation is $H:[0,1] \times [0,2\pi] \to \mathbb{R}^2$
+2. ### **Deformation**:
+   The deformation is $H:[0,1] \times [0,2\pi] \to \mathbb{R}^2$
 ```math
 H(t,\theta) = (1-t)\gamma_1(\theta) + t\gamma_2(\theta).
 ```
 
-3. **Deform and adjust** The curve will deform over $M$ periods of length $1/M$. After each period, perform a gradient descent on
+3. ### **Deform and adjust**:
+   The curve will deform over $M$ periods of length $1/M$. After each period, perform a gradient descent on
 ```math
 -\sum_{1 \leq i < j \leq n}\log|H(k/M,\theta_i) - H(k/M,\theta_j)|,
 ```
   with an initial $\vec \theta$ being the $\theta_i$'s for the current points on the curve $H(k/M,\theta)$. We then get the Fekete points for the   current curve. 
 
-4. Repeat step 3 until $t=1$.
+4. ### Repeat step 3 until $t=1$.
 
 ## Computation Time vs Computation Time of Gradient Descent.
 Here is an example of the difference in computation time using this method with various time step intervals versus using just Gradient Descent with randomly selected starting points, for the curve
@@ -72,10 +74,10 @@ Here is an example of the difference in computation time using this method with 
 
 
 ## Potential Applications
-1. # **Electrons In a Closed Space**:
+1. ### **Electrons In a Closed Space**:
    electrons push each other.  If each electron in a closed space represents a point, the positions of the electrons will move to the Fekete points. Using the homotopy method can help us understand how electrons might move when a closed space is changing.
-3. # **Minimizing Sensor Interference**:
+3. ### **Minimizing Sensor Interference**:
    When setting multiple sensors in an environment, two sensors will interfere with each other more the closer they are. As such, we want to try and distance every pair of sensors as far away as to minimize the total interference for all the sensors in the entire environment.
-5. # **Setting Up Boundary Value Problems for PDEs**:
+5. ### **Setting Up Boundary Value Problems for PDEs**:
    Given a non-rectangular and non-circle domain $\Omega$ for a boundary value problem, picking the Fekete points of the domain lets us find a polynomial $p$ that is similar to the boundary $\partial\Omega$, which is also smooth. Additionally, using the Fekete points, find what the solution $u$ will equal at those points. Then we can say $u$ equals the smooth function $p$ on $\partial \Omega$. We can then solve for $u$ with a smooth boundary, which is much easier than if it wasn't smooth
 
