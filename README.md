@@ -18,8 +18,12 @@ Ideally we want to find points $z_1,\dots,z_n\in \Omega \subset \mathbb{C}$ whic
 (By the Maximum Modulus Principle, Fekete points will lie on the boundary $\partial\Omega$.)
 
 #Method
-On the unit circle $C$, the Fekete points are the roots of unity (this can be shown using [Hadamard's Determinant Inequality](https://en.wikipedia.org/wiki/Hadamard%27s_inequality)). Using this, we will continuously deform the circle into $\partial\Omega$, and follow where the Fekete points will move. However these points will not remain Fekete points on the curve during the deformation. Periodically we will adjust the points on the curve to Fekete pts using Gradient Descent while the curve is deforming. This is all done in the following steps.
-We need paramterizations of the curves: 
+On the unit circle $C$, the Fekete points are the roots of unity (this can be shown using [Hadamard's Determinant Inequality](https://en.wikipedia.org/wiki/Hadamard%27s_inequality)). Using this, we will continuously deform the circle into $\partial\Omega$, and follow where the Fekete points will move. However these points will not remain Fekete points on the curve during the deformation. Periodically we will adjust the points on the curve to Fekete pts using Gradient Descent while the curve is deforming. 
+<img width="960" height="720" alt="Fekete_Configuration" src="https://github.com/user-attachments/assets/7c49fde3-cce9-4321-ac53-f5670498078e" />
+
+
+
+This is all done in the following steps:
 1. **Paramerize the curves**: The circle is $\gamma_1:[0,2\pi] \to \mathbb{R}^2$, \hspace{0.3cm}$\gamma_1(\theta) = (\cos\theta, \sin\theta)$.
 
    For $\partial\Omega$, given a discrete set of points $\{z_i\}_{i=1}^k \in \partial\Omega$, apply the **Fast Fourier Transform** to find a smooth approximation
