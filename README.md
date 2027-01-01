@@ -32,7 +32,7 @@ On the unit circle $C$, the Fekete points are the roots of unity (this can be sh
 ```math
 \gamma_2: [0,2\pi] \to \mathbb{R}^2, \hspace{0.4cm}\gamma_2(\theta) = \sum_{n=0}^K(a_n,b_n)\cos(n\theta) + (\alpha_n,\beta_n)\sin(n\theta).
 ```
-2. ### **Deformation**:
+2. ### **Create the deformation**:
    The deformation is $H:[0,1] \times [0,2\pi] \to \mathbb{R}^2$
 ```math
 H(t,\theta) = (1-t)\gamma_1(\theta) + t\gamma_2(\theta).
