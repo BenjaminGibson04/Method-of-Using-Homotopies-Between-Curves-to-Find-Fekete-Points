@@ -5,12 +5,6 @@ import matplotlib.pyplot as plt
 import functools
 import functions
 import Gradient_Descent 
-from rich.console import Console
-import atexit
-
-status = Console().status("[bold green]Running...")
-status.start()
-atexit.register(status.stop)
 
 #f - starting curve
 #g - ending curve
