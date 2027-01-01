@@ -1,0 +1,2 @@
+# Method-of-Using-Homotopies-Between-Curves-to-Find-Fekete-Points
+This repository includes an algorithm in Python that uses Homotopies between a circle and a smooth closed curve to find Fekete points on the domain that is contained inside the closed curve. Documentation discussing how the method works, comparison of computation time to other methods, and a brief description of various applications.
