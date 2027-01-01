@@ -72,7 +72,10 @@ Here is an example of the difference in computation time using this method with 
 
 
 ## Potential Applications
-1. **Electrons In a Closed Space**: electrons push each other.  If each electron in a closed space represents a point, the positions of the electrons will move to the Fekete points. Using the homotopy method can help us understand how electrons might move when a closed space is changing.
-2. **Minimizing Sensor Interference**: When setting multiple sensors in an environment, two sensors will interfere with each other more the closer they are. As such, we want to try and distance every pair of sensors as far away as to minimize the total interference for all the sensors in the entire environment.
-3. **Setting Up Boundary Value Problems for PDEs**: Given a non-rectangular and non-circle domain $\Omega$ for a boundary value problem, picking the Fekete points of the domain lets us find a polynomial $p$ that is similar to the boundary $\partial\Omega$, which is also smooth. Additionally, using the Fekete points, find what the solution $u$ will equal at those points. Then we can say $u$ equals the smooth function $p$ on $\partial \Omega$. We can then solve for $u$ with a smooth boundary, which is much easier than if it wasn't smooth
+1. # **Electrons In a Closed Space**:
+   electrons push each other.  If each electron in a closed space represents a point, the positions of the electrons will move to the Fekete points. Using the homotopy method can help us understand how electrons might move when a closed space is changing.
+3. # **Minimizing Sensor Interference**:
+   When setting multiple sensors in an environment, two sensors will interfere with each other more the closer they are. As such, we want to try and distance every pair of sensors as far away as to minimize the total interference for all the sensors in the entire environment.
+5. # **Setting Up Boundary Value Problems for PDEs**:
+   Given a non-rectangular and non-circle domain $\Omega$ for a boundary value problem, picking the Fekete points of the domain lets us find a polynomial $p$ that is similar to the boundary $\partial\Omega$, which is also smooth. Additionally, using the Fekete points, find what the solution $u$ will equal at those points. Then we can say $u$ equals the smooth function $p$ on $\partial \Omega$. We can then solve for $u$ with a smooth boundary, which is much easier than if it wasn't smooth
 
