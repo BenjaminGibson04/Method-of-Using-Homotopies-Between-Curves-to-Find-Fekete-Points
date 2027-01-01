@@ -41,4 +41,6 @@ H(t,\theta) = (1-t)\gamma_1(\theta) + t\gamma_2(\theta).
 ```math
 -\sum_{1 \leq i < j \leq n}\log|H(k/M,\theta_i) - H(k/M,\theta_j)|
 ```
-   with an initial $\vec \theta$ being $\theta_i$'s for the current points on the curve $H(k/M,\theta)$.
+   with an initial $\vec \theta$ being $\theta_i$'s for the current points on the curve $H(k/M,\theta)$. We then get the Fekete points for the current curve. 
+
+4. Repeat step 3 until $t=1$. 
