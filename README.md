@@ -11,7 +11,7 @@ V = \begin{pmatrix}
   1 & z_n & z_n^2 & \cdots & z_n^n\\
 \end{pmatrix}.
 ```
-Ideally we want to find points $z_1,\dots,z_n\in \Omega \subset \mathbb{C}$ which prevent vector columns of $V$ from being almost linearly dependent, making the sum of least squares problem more stable. We want to maximize
+Ideally we want to find points $z_1,\dots,z_n\in \Omega \subset \mathbb{C}$ which prevent vector columns of $V$ from being almost linearly dependent, making the problem more stable. Thus we want to maximize
 ```math
 \det|V| = \prod_{1 \leq i < j \leq n}|z_i - z_j| \hspace{0.8cm} \text{or equivalently } \sum_{1 \leq i < j \leq n}\log|z_i - z_j|.
 ```
