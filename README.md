@@ -1,7 +1,7 @@
 # Method-of-Using-Homotopies-Between-Curves-to-Find-Fekete-Points
 This repository includes an algorithm in Python that uses Homotopies between a circle and a smooth closed curve to find Fekete points on the domain that is contained inside the closed curve. Documentation discussing how the method works, comparison of computation time to other methods, and a brief description of various applications.
 
-##Introduction
+## Introduction
 When performing polynomial interpolation, our goal is to solve the sum of least squares problem $V\vec x = \vec b$, where $V$ is the Vandermonde matrix
 ```math
 V = \begin{pmatrix}
@@ -17,7 +17,7 @@ Ideally we want to find points $z_1,\dots,z_n\in \Omega \subset \mathbb{C}$ whic
 ```
 (By the Maximum Modulus Principle, Fekete points will lie on the boundary $\partial\Omega$.)
 
-#Method
+# Method
 On the unit circle $C$, the Fekete points are the roots of unity (this can be shown using [Hadamard's Determinant Inequality](https://en.wikipedia.org/wiki/Hadamard%27s_inequality)). Using this, we will continuously deform the circle into $\partial\Omega$, and follow where the Fekete points will move. However these points will not remain Fekete points on the curve during the deformation. Periodically we will adjust the points on the curve to Fekete pts using Gradient Descent while the curve is deforming. 
 
 <p align="center">
@@ -25,7 +25,7 @@ On the unit circle $C$, the Fekete points are the roots of unity (this can be sh
 <p>
 
 
-This is all done in the following steps:
+## Steps
 1. **Paramerize the curves**: The circle is $\gamma_1:[0,2\pi] \to \mathbb{R}^2$, \hspace{0.3cm}$\gamma_1(\theta) = (\cos\theta, \sin\theta)$.
 
    For $\partial\Omega$, given a discrete set of points $\{z_i\}_{i=1}^k \in \partial\Omega$, apply the **Fast Fourier Transform** to find a smooth approximation
