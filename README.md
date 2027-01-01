@@ -61,5 +61,18 @@ Here is an example of the difference in computation time using this method with 
 - Differences in computation times will differ for different curves.
 
 
+## Questions for Further Exploration
+1. Notice the paths of the Fekete points on the homotopy:
+<p align="center">
+<img width="584" height="446" alt="Screenshot 2027-01-01 at 3 46 33 AM" src="https://github.com/user-attachments/assets/97a74e93-883c-4f06-8092-beb6d26ed9e6" />
+<p>
+  There is not a clear visual understanding of these paths. Further study of the deformation of the curves and how the Fekete points change may lead to a to clearly predict these paths. 
+2. How might such paths of the Fekete points differ depending on the number of points. 
+3. Might deforming the curve with differing time steps change the efficiency of this method? Ho might we be able to minimize the time it takes for GD to adjust the points?
 
+
+## Potential Applications
+1. **Electrons In a Closed Space**: electrons push each other.  If each electron in a closed space represents a point, the positions of the electrons will move to the Fekete points. Using the homotopy method can help us understand how electrons might move when a closed space is changing.
+2. **Minimizing Sensor Interference**: When setting multiple sensors in an environment, two sensors will interfere with each other more the closer they are. As such, we want to try and distance every pair of sensors as far away as to minimize the total interference for all the sensors in the entire environment.
+3. **Setting Up Boundary Value Problems for PDEs**: Given a non-rectangular and non-circle domain $\Omega$ for a boundary value problem, picking the Fekete points of the domain lets us find a polynomial $p$ that is similar to the boundary $\partial\Omega$, which is also smooth. Additionally, using the Fekete points, find what the solution $u$ will equal at those points. Then we can say $u$ equals the smooth function $p$ on $\partial \Omega$. We can then solve for $u$ with a smooth boundary, which is much easier than if it wasn't smooth
 
