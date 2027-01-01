@@ -11,13 +11,11 @@ V = \begin{pmatrix}
   1 & z_n & z_n^2 & \cdots & z_n^n\\
 \end{pmatrix}.
 ```
-Ideally we want to find points $z_1,\dots,z_n\in \Omega$ which prevent vector columns of $V$ from being almost linearly dependent, making the sum of least squares problem more stable. We want to maximize
+Ideally we want to find points $z_1,\dots,z_n\in \Omega \subset \mathbb{C}$ which prevent vector columns of $V$ from being almost linearly dependent, making the sum of least squares problem more stable. We want to maximize
 ```math
-\det|V| = \prod_{1 \leq i < j \leq n}|z_i - z_j|.
+\det|V| = \prod_{1 \leq i < j \leq n}|z_i - z_j| \hspace{0.8cm} \text{or equivalently } \sum_{1 \leq i < j \leq n}\log|z_i - z_j|.
 ```
-or equivalently
-```math
-\max_{z_1,\dots,z_n\in\Omega} \sum_{1 \leq i < j \leq n}\log|z_i - z_j|.
-```
-By the Maximum Modulus Principle, 
+(By the Maximum Modulus Principle, Fekete points will lie on the boundary $\partial\Omega$.)
+
 #Method
+On the unit circle $C$, the Fekete points are the roots of unity (this can be shown using [Hadamard's Determinant Inequality](https://en.wikipedia.org/wiki/Hadamard%27s_inequality))
