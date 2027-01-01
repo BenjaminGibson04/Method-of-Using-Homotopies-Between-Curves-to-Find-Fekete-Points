@@ -39,8 +39,17 @@ H(t,\theta) = (1-t)\gamma_1(\theta) + t\gamma_2(\theta).
 
 3. **Deform and adjust** The curve will deform over $M$ periods of length $1/M$. After each period, perform a gradient descent on
 ```math
--\sum_{1 \leq i < j \leq n}\log|H(k/M,\theta_i) - H(k/M,\theta_j)|
+-\sum_{1 \leq i < j \leq n}\log|H(k/M,\theta_i) - H(k/M,\theta_j)|,
 ```
-   with an initial $\vec \theta$ being $\theta_i$'s for the current points on the curve $H(k/M,\theta)$. We then get the Fekete points for the current curve. 
+  with an initial $\vec \theta$ being the $\theta_i$'s for the current points on the curve $H(k/M,\theta)$. We then get the Fekete points for the   current curve. 
 
-4. Repeat step 3 until $t=1$. 
+4. Repeat step 3 until $t=1$.
+
+## Computation Time vs Computation Time of Gradient Descent.
+Here is an example of the difference in computation time using this method with various time step intervals versus using just Gradient Descent with randomly selected starting points, for the curve
+```math
+  \gamma(\theta) = (\cos\theta+\sin\theta, \sin\theta - \sin(3\theta)/3).
+```
+<img width="639" height="475" alt="Screenshot 2027-01-01 at 2 15 06 AM" src="https://github.com/user-attachments/assets/f1a0ae33-750a-4de6-a43f-3dbbdc44aa1d" />
+
+
